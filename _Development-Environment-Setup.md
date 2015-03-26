@@ -1,5 +1,5 @@
 ### Adding and Installing a Development System
-The following was written and test on an Ubuntu 14.04
+The following was written and tested on an Ubuntu 14.04
 host.
 ## Download Android Studio:
     http://developer.android.com/sdk/index.html#Other
@@ -71,9 +71,9 @@ host.
         This displays the LogCat window (which may have valuable
         debugging information.
 
-    Want to check for an update from Github:
+    Want to check for an update from Github?
         Press the VCS down arrow
-    Want to complile the project and download it to a device:
+    Want to complile the project and download it to a device?
         Look for the project, e.g. mobile in the center and
-        then press the green right icon next to it.
+        then press the green right arrow icon next to it.
 ## That's it!
