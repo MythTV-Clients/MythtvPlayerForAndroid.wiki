@@ -1,7 +1,7 @@
 ### DB Browse Progam
 Put this script in a directory that exists in an existing $PATH and
 make it executable. Choose any filename, for example dav.py (dump
-and browse python script.)
+and view python script.)
 ``` python
 #!/usr/bin/env python
 
