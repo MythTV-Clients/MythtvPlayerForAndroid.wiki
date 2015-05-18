@@ -1,9 +1,9 @@
 ### Adding and Installing a Development System
 The following was written and tested on an Ubuntu 15.04 host.
-## Download Android Studio:
-    [Download Android Studio and SDK Tools](http://developer.android.com/sdk/index.html#Other)
+##[Download Android Studio and SDK Tools](http://developer.android.com/sdk/index.html#Other)
+The most likely choice is: All Android Studio Packages
 ## For this example, save in ~/source:
-    mv ~Download/android-studio-ide-135.1740770-linux.zip ~/source
+    mv ~/Download/android-studio-ide-135.1740770-linux.zip ~/source
     unzip android-studio-ide-135.1740770-linux.zip
     rm android-studio-ide-135.1740770-linux.zip
 
@@ -11,9 +11,10 @@ The following was written and tested on an Ubuntu 15.04 host.
     sudo apt-get install git gradle
 
 ## Install Java 1.8:
-    [Full instructions](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html)
+[Full instructions](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html)
 
-    Or, just do:
+Or, just do:
+
     sudo add-apt-repository ppa:webupd8team/java
     sudo apt-get update
     sudo apt-get install oracle-java8-installer
@@ -62,13 +63,19 @@ The following was written and tested on an Ubuntu 15.04 host.
     Select the following repository:
         https://github.com/MythTV-Clients/MythtvPlayerForAndroid
     Press: Clone
+        That completes the installation.
+
     Press: Yes (if you'd like to start working on the project now.)
+
     Click on the link: Install missing platform(s) and sync now
-    Look at the line in the lower left and select Android...
+
+    Look at the line in the lower left and select Android
         This displays the LogCat window (which may have valuable
         debugging information.
+
     To check for an update from Github:
         Press the VCS down arrow
+
     To complile the project and download it to a device:
         Press the green right arrow icon (next to "app" roughly
         in the top center of the window.)
