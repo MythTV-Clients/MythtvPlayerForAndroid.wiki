@@ -29,11 +29,13 @@ There are three ways to submit translations work:
  - Copy the values/strings.xml files and put them in the directories above
  - Issue a `Pull Request`
 1. Use Android Studio's translation feature
- - Open the strings.xml file and note the ability to invoke the translations editor
-1. Get a copy of [strings.xml](https://github.com/MythTV-Clients/MythTvPlayerForAndroid/blob/master/core/src/main/res/values/strings.xml), the default translations file
+ - Open the strings.xml file (~/StudioProjects/MythtvPlayerForAndroid/app/src/main/res/values/strings.xml) and select `Open editor` near the upper right
+1. Get a copy of [strings.xml](https://github.com/MythTV-Clients/MythTvPlayerForAndroid/blob/master/core/src/main/res/values/strings.xml) (the default translations file)
  - Using any editing tool (that supports the character set of interest,) complete the translation
  - Paste the new `strings.xml` file to the newly created issue
-1. There is also an `arrarys.xml` file that needs to be translated (it's much smaller)
+
+There is also an `arrarys.xml` file that needs to be translated (only six lines need translating currently)
+
 A developer will merge the new translation with the official source.
 
 ####And most important, thanks for helping the *MythTV Player For Android* project!!!
