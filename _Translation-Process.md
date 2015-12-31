@@ -5,7 +5,7 @@ strings used in the application.
 
 The following steps are recommended:
 
-1. Check *GitHub* for [existing translations](https://github.com/MythTV-Clients/MythtvPlayerForAndroid/tree/master/app/src/main/res)
+1. Check *GitHub* for [existing translations](https://github.com/MythTV-Clients/MythtvPlayerForAndroid/tree/master/app/src/main/res) and (https://github.com/MythTV-Clients/MythtvPlayerForAndroid/blob/master/app/src/main/res/values/strings.xml)
  - Look for directories under the above like: `values-de` (the German translations)
  - Under the directory, look for a file named `strings.xml`
 1. Check for:
@@ -24,13 +24,14 @@ The following steps are recommended:
 There are three ways to submit translations work:
 
 1. In *GitHub*, create a `fork` (preferred)
- - Complete the translation in the private copy of [strings.xml](https://github.com/MythTV-Clients/MythTvPlayerForAndroid/blob/master/core/src/main/res/values/strings.xml)
- - Add a new directories (for core, mobile and tv) like values-de
+ - Complete the translation in the private copy of the app [strings.xml](https://github.com/MythTV-Clients/MythTvPlayerForAndroid/blob/master/app/src/main/res/values/strings.xml)
+ - Complete the translation in the private copy of the core [strings.xml](https://github.com/MythTV-Clients/MythTvPlayerForAndroid/blob/master/core/src/main/res/values/strings.xml)
+ - Add a new directories (for core and res) like values-de
  - Copy the values/strings.xml files and put them in the directories above
  - Issue a `Pull Request`
 1. Use Android Studio's translation feature
  - Open the strings.xml file (~/StudioProjects/MythtvPlayerForAndroid/app/src/main/res/values/strings.xml) and select `Open editor` near the upper right
-1. Get a copy of [strings.xml](https://github.com/MythTV-Clients/MythTvPlayerForAndroid/blob/master/core/src/main/res/values/strings.xml) (the default translations file)
+1. Get a copy of the two strings.xml files in the *GitHub* section above
  - Using any editing tool (that supports the character set of interest,) complete the translation
  - Paste the new `strings.xml` file to the newly created issue
 
