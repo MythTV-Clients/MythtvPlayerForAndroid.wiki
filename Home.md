@@ -21,14 +21,12 @@ Known Decoding Status (testing in progress):
 
 MythTV Version | Def. | Player | VLC | JW Player
 -------------- | ---- |------ | --- | ---------
-0.28-pre | SD | Fails @ |OK | Fails @@
+0.28-pre | SD | Fails @ |OK | Fails @
 0.28-pre | HD | OK | OK | OK
 0.27 | SD | OK |OK | OK
 0.27 | HD | Fails @ | Fails † | Fails ††
 
-@  Picture is scribbled, mythtranscode.log has thousands of *AFD: Audio stream changed* errors.
-
-@@ Picture is scribbled (near horizontal lines), audio OK.
+@ Picture is scribbled (near horizontal lines), audio OK.
 
 † Likely to be jumpy and/or pixelated
 
