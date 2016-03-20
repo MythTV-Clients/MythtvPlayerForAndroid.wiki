@@ -1,9 +1,10 @@
-MythTV Player For Android is currently available to alpha testers only.
-Users must have a working MythTV backend running 0.27 or 0.28-pre.
+*MythTV Player For Android* is currently available to alpha testers only.
+Users must have a working *MythTV* backend running 0.27 or 0.28-pre and
+*Android* version 4.2 or above.
 
 Please see the [Google Play Store](https://play.google.com/store/apps/details?id=org.mythtv.android) for a description of this app.
 
-**Special note**. In a previous life, MythTV Android Frontend received a
+**Special note**. In a previous life, *MythTV Android Frontend* received a
 number of negative comments about Live TV playback. This app, as well as its
 predecessor, **DOES NOT PLAY Live TV**. It can't because it connects to the
 MythTV backend via the Services API. That API runs on the backend and it
@@ -19,7 +20,7 @@ Users interested in adding translations should go to the [Translations Process](
 
 Known Decoding Status (testing in progress):
 
-MythTV Version | Def. | Player | VLC | JW Player
+MythTV Version | Video | Internal Player | VLC | JW Player
 -------------- | ---- |------ | --- | ---------
 0.28-pre | SD | Fails @ |OK | Fails @
 0.28-pre | HD | OK | OK | OK
