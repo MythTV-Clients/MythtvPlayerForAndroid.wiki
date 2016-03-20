@@ -5,7 +5,7 @@ strings used in the application.
 
 The following steps are recommended:
 
-1. Check *GitHub* for [existing translations](https://github.com/MythTV-Clients/MythtvPlayerForAndroid/tree/master/app/src/main/res) and (https://github.com/MythTV-Clients/MythtvPlayerForAndroid/blob/master/app/src/main/res/values/strings.xml)
+1. Check *GitHub* for [existing translations](https://github.com/MythTV-Clients/MythtvPlayerForAndroid/blob/master/presentation/src/main/res) and (https://github.com/MythTV-Clients/MythtvPlayerForAndroid/blob/master/presentation/src/main/res/values/strings.xml)
  - Look for directories under the above like: `values-de` (the German translations)
  - Under the directory, look for a file named `strings.xml`
 1. Check for:
@@ -24,8 +24,7 @@ The following steps are recommended:
 There are three ways to submit translations work:
 
 1. In *GitHub*, create a `fork` (preferred)
- - Complete the translation in the private copy of the app [strings.xml](https://github.com/MythTV-Clients/MythTvPlayerForAndroid/blob/master/app/src/main/res/values/strings.xml)
- - Complete the translation in the private copy of the core [strings.xml](https://github.com/MythTV-Clients/MythTvPlayerForAndroid/blob/master/core/src/main/res/values/strings.xml)
+ - Complete the translation in the private copy of the presentation [strings.xml](https://github.com/MythTV-Clients/MythtvPlayerForAndroid/blob/master/presentation/src/main/res/values/strings.xml)
  - Add a new directories (for core and res) like values-de
  - Copy the values/strings.xml files and put them in the directories above
  - Issue a `Pull Request`
