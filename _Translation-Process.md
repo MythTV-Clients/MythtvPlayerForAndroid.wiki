@@ -35,7 +35,7 @@ There are three ways to submit translations work:
  - Using any editing tool (that supports the character set of interest,) complete the translation
  - Paste the new `strings.xml` file to the newly created issue
 
-There is also an `arrarys.xml` file that needs to be translated (only six lines need translating currently)
+Don't forget the `arrarys.xml` file mentioned earlier.
 
 A developer will merge the new translation with the official source.
 
