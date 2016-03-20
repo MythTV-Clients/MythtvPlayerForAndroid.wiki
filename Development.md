@@ -7,8 +7,8 @@ Place brief descriptions here and link to the pages.
 1. To setup a full development environment, see [Development Environment](https://github.com/MythTV-Clients/MythTvPlayerForAndroid/wiki/_Development-Environment-Setup)
 
 ###Database Information
+The bulk of the DB is no longer stored in SQL. Only the search feature uses SQL.
 1. To look at the database, see [Browsing SQL](https://github.com/MythTV-Clients/MythTvPlayerForAndroid/wiki/_Browsing-SQL)
-1. [Database schema](https://github.com/MythTV-Clients/MythTvPlayerForAndroid/wiki/_Database-Schema-and-Examples)
 
 ###Wiki Maintenance
 1. [Format Guidelines](https://github.com/MythTV-Clients/MythTvPlayerForAndroid/wiki/_Format-Guidelines)
