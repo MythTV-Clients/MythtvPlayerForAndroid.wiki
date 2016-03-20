@@ -16,6 +16,5 @@ is one external player known to work well. It's available at
 the *Play Store*.
 
 ###Troubleshooting connection/results problems
-If the *MythTV* backend(s) are [properly configured](MythTV-Configuration-Suggestions)
-
+If the *MythTV* backend(s) are [properly configured](MythTV-Configuration-Suggestions),
 then please see: [Connection Troubleshooting Guidelines](Connection-Troubleshooting-Guidelines)
