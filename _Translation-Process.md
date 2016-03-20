@@ -5,9 +5,10 @@ strings used in the application.
 
 The following steps are recommended:
 
-1. Check *GitHub* for [existing translations](https://github.com/MythTV-Clients/MythtvPlayerForAndroid/blob/master/presentation/src/main/res) and (https://github.com/MythTV-Clients/MythtvPlayerForAndroid/blob/master/presentation/src/main/res/values/strings.xml)
+1. Check this *GitHub* directory for [translations](https://github.com/MythTV-Clients/MythtvPlayerForAndroid/blob/master/presentation/src/main/res), [for example](https://github.com/MythTV-Clients/MythtvPlayerForAndroid/blob/master/presentation/src/main/res/values/strings.xml)
  - Look for directories under the above like: `values-de` (the German translations)
  - Under the directory, look for a file named `strings.xml`
+ - There are also a handful of words in `values/arrays.xml` in the directory above too
 1. Check for:
  - Open translation [*issues*](https://github.com/MythTV-Clients/MythTvPlayerForAndroid/issues?labels=translations&page=1&state=open)
  - Closed translation:
