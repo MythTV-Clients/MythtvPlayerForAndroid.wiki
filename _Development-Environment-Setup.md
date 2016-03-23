@@ -77,6 +77,6 @@ Or, just do:
         Press the VCS down arrow
 
     To complile the project and download it to a device:
-        Press the green right arrow icon (next to "app" roughly
+        Press the green right arrow icon (next to "presentation" roughly
         in the top center of the window.)
 ## Happy building!
