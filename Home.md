@@ -1,5 +1,5 @@
 *MythTV Player For Android* is currently available to alpha testers only.
-Users must have a working *MythTV* backend running 0.27.6 (updated 2016-01-22) or 0.28-pre and
+Users must have a working *MythTV* backend running 0.27.6 or 0.28-rc1 and
 *Android* version 4.2 or above.
 
 Please see the [Google Play Store](https://play.google.com/store/apps/details?id=org.mythtv.android) for a description of this app.
