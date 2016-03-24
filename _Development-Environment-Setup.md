@@ -69,6 +69,12 @@ Or, just do:
 
     Click on the link: Install missing platform(s) and sync now
 
+     Go to File > Settings > Plugins
+        - Click on Browse repositories...
+        - Search for Lombok Plugin
+        - Click on Install plugin
+        - Restart Android Studio
+
     Look at the line in the lower left and select Android
         This displays the LogCat window (which may have valuable
         debugging information.
