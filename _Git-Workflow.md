@@ -26,6 +26,7 @@ on this projects Issues list. E.g. 123-add-new-some-feature-name.
 
 ## Develop a New Feature
 This is the typical steps a developer would take in order to develop a new feature using this workflow.
+
 1. Create a new feature branch from the develop branch
   ``git checkout -b feature/issue_xyz_some_description``
 2. Code new feature
@@ -42,6 +43,7 @@ This is the typical steps a developer would take in order to develop a new featu
 
 ## Create a Manual Release
 This is the typical steps a developer would take in order to perform a release using this workflow.
+
 1. Create a new release branch from the develop branch
   ``git checkout -b release/issue_xyz_some_description``
 2. Perform the release (via gradle) on the release branch
@@ -58,6 +60,7 @@ This is the typical steps a developer would take in order to perform a release u
 
 ## Patch a Production Issue
 This is the typical steps a developer would take in order to develop a hotfix for a production issue using this workflow.
+
 1. Create hotfix branch from production tag on master branch from the release tag which the issue affects
 2. Code hotfix
 3. Commit changes to hotfix branch
