@@ -32,7 +32,7 @@ There are three ways to submit translations work:
  - Commit
  - Issue a `Pull Request`
 1. Use Android Studio's translation feature
- - Create a new branch, e.g. feature/issue_nnn_<language>
+ - Create a new branch, e.g. feature/issue_nnn_\<language\>
  - Open the strings.xml file (~/StudioProjects/MythtvPlayerForAndroid/presentation/src/main/res/values/strings.xml) and select `Open editor` near the upper right
  - Commit and issue a PR as above
 1. Get a copy of the two strings.xml files in the *GitHub* section above
