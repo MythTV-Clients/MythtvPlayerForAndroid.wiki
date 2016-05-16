@@ -22,9 +22,9 @@ The following steps are recommended:
 
 #### Submitting the new (or updated) translations
 
-There are three ways to submit translations work:
+There are three ways to submit translations work. Either of the 1st two are preferred:
 
-1. In *GitHub*, create a `fork` (preferred)
+1. In *GitHub*, create a `fork`
  - Complete the translation in the private copy of the presentation [strings.xml](https://github.com/MythTV-Clients/MythtvPlayerForAndroid/blob/master/presentation/src/main/res/values/strings.xml)
  - Create a branch
  - Add a new directories (for presentation) like values-de
