@@ -26,11 +26,15 @@ There are three ways to submit translations work:
 
 1. In *GitHub*, create a `fork` (preferred)
  - Complete the translation in the private copy of the presentation [strings.xml](https://github.com/MythTV-Clients/MythtvPlayerForAndroid/blob/master/presentation/src/main/res/values/strings.xml)
- - Add a new directories (for core and res) like values-de
- - Copy the values/strings.xml files and put them in the directories above
+ - Create a branch
+ - Add a new directories (for presentation) like values-de
+ - Copy the values/strings.xml files and put them in the directory above
+ - Commit
  - Issue a `Pull Request`
 1. Use Android Studio's translation feature
- - Open the strings.xml file (~/StudioProjects/MythtvPlayerForAndroid/app/src/main/res/values/strings.xml) and select `Open editor` near the upper right
+ - Create a new branch, e.g. feature/issue_nnn_<language>
+ - Open the strings.xml file (~/StudioProjects/MythtvPlayerForAndroid/presentation/src/main/res/values/strings.xml) and select `Open editor` near the upper right
+ - Commit and issue a PR as above
 1. Get a copy of the two strings.xml files in the *GitHub* section above
  - Using any editing tool (that supports the character set of interest,) complete the translation
  - Paste the new `strings.xml` file to the newly created issue
