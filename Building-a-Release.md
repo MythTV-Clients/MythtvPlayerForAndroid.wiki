@@ -1,0 +1,78 @@
+These instructions are to be followed for preparing a release to the Google Play Store, Amazon App Store, etc.
+
+## Prerequisites
+* Verify all GitHub Issues for a Milestone have been completed
+  * If outstanding issues exist, then these need to be moved to another Milestone
+
+## Update local `develop` branch
+The local `develop` branch needs to be updated to the latest remote `develop` branch. All outstanding issues need to be resolved, per the above prerequisites, for the intended release Milestone. This also includes all outstanding Pull Requests intended for the Milestone.
+
+* Checkout the develop branch
+
+  `git checkout develop`
+
+  `git pull`
+
+* Handle any merge conflicts
+
+## Prepare a local release branch
+This must be initiated from the `develop` branch as it will contain code for all existing completed issues. This branch will also be used to flush out any last minute bugs that might have surfaced from testing.
+
+* Create a `release` branch
+
+  `git checkout -b release/[version number]`
+
+* Update the version details
+
+  Edit `build.gradle`
+  Update the values for:
+    allProjects -> 
+      ext -> 
+        androidVersionCode
+        androidVersionName
+
+* Commit these values to the branch
+* Update any screenshot
+  * Make sure they are placed in the appropriate device-type directory under `/metadata/[language code]`
+* Create a changelog
+  * Create a changelog file: `/metadata/[language code]/changelogs/[androidVersionCode].txt
+  * Add all git changelog details to the file
+  * Commit the change to the `relase` branch
+* Adjust any other details for any of the other supported languages under `/metadata`
+  * Commit the changes to the `release` branch
+
+## Build a Release
+This action needs to occur in the root of the project. **Note that the correct signing key needs to have been previously established in the local gradle configuration files or the build will not produce a valid APK for uploading to the Google Play Store.**
+
+* Assemble the release
+
+  `./gradlew clean assembleRelease
+
+* Tag the release
+
+  `git tag -a mythtv-player-[androidVersionName] -m 'Release of mythtv-player-[androidVersionName]'`
+
+* Push changes and tags to the remote `release` branch
+
+  `git push`
+
+  `git push --tags`
+
+* Create a Pull Request on GitHub to merge the `release` branch to the `develop` branch
+
+* Merge the Release Tag to `master`
+
+  `git checkout master`
+
+  `git merge --no-ff mythtv-player-[androidVersionName]`
+
+  `git push`
+
+* Create a Release on GitHub
+  * Use the interface to create a Release from the newly created tag
+  * Upload the APK to the Release
+  * Update the changelog for the Release
+
+* Use Fastlane Supply to issue the release to the Google Play Store
+  * TBD
+  * Fastlane Supply can be used to upload the APK, artwork and screenshots, and Google Play Store listing details.
