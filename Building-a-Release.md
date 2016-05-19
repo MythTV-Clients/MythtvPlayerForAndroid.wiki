@@ -34,6 +34,7 @@ This must be initiated from the `develop` branch as it will contain code for all
 * Commit these values to the branch
 * Update any screenshot
   * Make sure they are placed in the appropriate device-type directory under `/metadata/[language code]`
+  * Always update the Navigation Drawer and About screenshots to reflect the new version of the application for promotional screenshots
 * Create a changelog
   * Create a changelog file: `/metadata/[language code]/changelogs/[androidVersionCode].txt
   * Add all git changelog details to the file
