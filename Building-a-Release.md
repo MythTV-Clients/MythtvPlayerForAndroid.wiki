@@ -83,9 +83,9 @@ This action needs to occur in the root of the project. **Note that the correct s
 
   `supply --json_key=[path to json file] --apk path/to/apk -p org.mythtv.android`
 
-  * Verbose output: --verbose
-  * Skip options: --skip_upload_apk, --skip_upload_metadata, --skip_upload_images, --skip_upload_screenshots
-  * Deploy to Alpha, Beta or Production: -a or --track
+  * Verbose output: `--verbose`
+  * Skip options: `--skip_upload_apk`, `--skip_upload_metadata`, `--skip_upload_images`, `--skip_upload_screenshots`
+  * Deploy to Alpha, Beta or Production: `-a` or `--track`
     * production
     * beta
     * alpha
