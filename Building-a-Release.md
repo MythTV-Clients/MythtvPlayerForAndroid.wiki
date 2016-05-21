@@ -75,5 +75,13 @@ This action needs to occur in the root of the project. **Note that the correct s
   * Update the changelog for the Release
 
 * Use Fastlane Supply to issue the release to the Google Play Store
-  * TBD
+  * Fastlane Supply can update all metadata, including changelogs and screenshots
+
+  `supply --json_key=[path to json file] --skip_upload_apk --package_name=org.mythtv.android`
+
   * Fastlane Supply can be used to upload the APK, artwork and screenshots, and Google Play Store listing details.
+
+  `supply --json_key=[path to json file] --apk path/to/apk --package_name=org.mythtv.android`
+
+  * Verbose output: --verbose
+  * Skip options: --skip_upload_apk, --skip_upload_metadata, --skip_upload_images, --skip_upload_screenshots
