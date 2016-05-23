@@ -6,6 +6,9 @@ Place brief descriptions here and link to the pages.
 ###Development Setup
 * To setup a full development environment, see [Development Environment](https://github.com/MythTV-Clients/MythTvPlayerForAndroid/wiki/_Development-Environment-Setup)
 
+### Building A Release Instructions
+* Defines the process for releasing the app, see [Building A Release](https://github.com/MythTV-Clients/MythTvPlayerForAndroid/wiki/_Building-a-Release)
+
 ###Database Information
 The bulk of the DB is no longer stored in SQL. Only the search feature uses SQL.
 * To look at the database, see [Browsing SQL](https://github.com/MythTV-Clients/MythTvPlayerForAndroid/wiki/_Browsing-SQL)
