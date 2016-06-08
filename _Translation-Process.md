@@ -39,7 +39,7 @@ There are three ways to submit translations work. Either of the 1st two are pref
  - Using any editing tool (that supports the character set of interest,) complete the translation
  - Paste the new `strings.xml` file to the newly created issue
 
-Don't forget the `arrarys.xml` file mentioned earlier.
+Don't forget the `arrays.xml` file mentioned earlier.
 
 A developer will merge the new translation with the official source.
 
