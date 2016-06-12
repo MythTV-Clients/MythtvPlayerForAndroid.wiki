@@ -38,7 +38,7 @@ This must be initiated from the `develop` branch as it will contain code for all
 * Create a changelog
   * Create a changelog file: `/metadata/[language code]/changelogs/[androidVersionCode].txt
   * Add all git changelog details to the file
-  * Commit the change to the `relase` branch
+  * Commit the change to the `release` branch
 * Adjust any other details for any of the other supported languages under `/metadata`
   * Commit the changes to the `release` branch
 
