@@ -47,7 +47,7 @@ This action needs to occur in the root of the project. **Note that the correct s
 
 * Assemble the release
 
-  `./gradlew clean assembleRelease
+  `./gradlew clean assembleRelease`
 
 * Tag the release
 
