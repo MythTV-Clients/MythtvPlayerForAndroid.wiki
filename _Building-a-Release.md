@@ -20,7 +20,7 @@ This must be initiated from the `develop` branch as it will contain code for all
 
 * Create a `release` branch
 
-On GitHub, create a release branch from the `develop` branch
+  On GitHub, create a release branch from the `develop` branch
   * From the `Code` view on the `develop`, search for `release/[version number]`
   * Click the Create Branch button when displayed
 
