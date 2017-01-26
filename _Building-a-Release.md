@@ -35,7 +35,6 @@ This must be initiated from the `develop` branch as it will contain code for all
         androidVersionCode
         androidVersionName
 
-* Commit these values to the branch
 * Update any screenshot
   * Make sure they are placed in the appropriate device-type directory under `/metadata/[language code]`
   * Always update the Navigation Drawer and About screenshots to reflect the new version of the application for promotional screenshots
@@ -45,6 +44,7 @@ This must be initiated from the `develop` branch as it will contain code for all
   * Commit the change to the `release` branch
 * Adjust any other details for any of the other supported languages under `/metadata`
   * Commit the changes to the `release` branch
+* Commit these values to the branch
 
 ## Build a Release
 This action needs to occur in the root of the project. **Note that the correct signing key needs to have been previously established in the local gradle configuration files or the build will not produce a valid APK for uploading to the Google Play Store.**
