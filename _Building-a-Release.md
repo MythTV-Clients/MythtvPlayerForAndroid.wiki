@@ -20,7 +20,11 @@ This must be initiated from the `develop` branch as it will contain code for all
 
 * Create a `release` branch
 
-  `git checkout -b release/[version number]`
+On GitHub, create a release branch from the `develop` branch
+  * From the `Code` view on the `develop`, search for `release/[version number]`
+  * Click the Create Branch button when displayed
+
+  `git checkout -b release/[version number] origin/develop`
 
 * Update the version details
 
@@ -45,13 +49,13 @@ This must be initiated from the `develop` branch as it will contain code for all
 ## Build a Release
 This action needs to occur in the root of the project. **Note that the correct signing key needs to have been previously established in the local gradle configuration files or the build will not produce a valid APK for uploading to the Google Play Store.**
 
-* Assemble the release
-
-  `./gradlew clean assembleRelease`
-
 * Tag the release
 
   `git tag -a mythtv-player-[androidVersionName] -m 'Release of mythtv-player-[androidVersionName]'`
+
+* Assemble the release
+
+  `./gradlew clean assembleRelease`
 
 * Push changes and tags to the remote `release` branch
 
